@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(ls c:/wamp64/www/olympus/*.jpeg c:/wamp64/www/olympus/*.jpg c:/wamp64/www/olympus/*.png)"
+    ]
+  }
+}
